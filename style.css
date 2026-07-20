@@ -1,0 +1,156 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root{
+    --nav-font-size:1rem;
+    --primary-white: white;
+    --heading-size: 2.5rem;
+    --primary-blue: rgb(20, 136, 182);
+    --para-size: 1rem;
+    --text-gray: #77797d;
+    --img-width: 350px;
+}
+
+.navlinks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    font-size: var(--nav-font-size);
+    position: relative; 
+}
+
+.logo{
+    font-weight: bold;
+}
+
+.links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.user {
+  color: var(--primary-white);
+  background-color: rgb(32, 201, 201);
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+
+.hamburger-btn{
+    display: none;          
+    font-size: 1.8rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+
+.mobile-menu{
+    display: none;              
+    position: absolute;
+    top: 100%;                 
+    right: 0;
+    width: 200px;
+    height: 100vh;
+    background-color: #1e2a38;
+    z-index: 10;               
+}
+
+.mobile-menu ul{
+    list-style: none;
+    padding: 30px 20px;
+}
+
+.mobile-menu li{
+    color: white;
+    padding: 15px 0;
+    font-size: 1.1rem;
+}
+
+
+.hamburger-btn:focus + .mobile-menu{
+    display: block;
+}
+
+.main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 40px;
+    gap: 40px;
+}
+
+.Content span{
+    display: block;
+}
+
+.Content h1{
+    font-size: var(--heading-size);
+    line-height: 1.3;
+}
+
+.highlight{
+    color: var(--primary-blue);
+    display: block;
+}
+
+.Content p{
+    font-size: var(--para-size);
+    color: var(--text-gray);
+    margin: 20px 0;
+    max-width: 400px;
+}
+
+.button{
+  background-color: var(--primary-blue);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.image{
+    width: var(--img-width);
+}
+
+.image img{
+    width: 100%;
+    display: block;
+}
+
+
+@media (max-width: 1024px) {
+  :root {
+    --nav-font-size: 0.85rem;
+    --heading-size: 1.8rem;
+    --img-width: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .links {
+    display: none;
+  }
+
+  .hamburger-btn{
+    display: block;
+  }
+
+ 
+  .main {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .Content p {
+    max-width: 100%;
+  }
+}
